@@ -3,7 +3,7 @@
 
 package:
   name: r-broom.helpers
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 16245642d70558a726bd2433d99d89996b9d230272d5042e816e14c1b1831f15
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
